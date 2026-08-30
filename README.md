@@ -19,6 +19,8 @@ Traditional data-driven SHM models treat sensors independently and ignore the ph
 Hawk aircraft starboard wing vibration dataset (multi-sensor, full-scale structural testing).
 Classes: Healthy, CTE (crack at trailing edge), RLE (root leading edge), TLE (tip leading edge).
 
+Drive link for dataset: 
+
 ## Results
 
 Leave-One-Out Cross Validation, PINN-GAT vs. GAT baseline:
